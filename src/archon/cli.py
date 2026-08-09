@@ -8,6 +8,8 @@ from archon.domain import Bar
 from archon.engine import PaperTradingEngine
 
 
+import utils.transport
+import utils.session
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="Archon demo-first Forex scalper")
     parser.add_argument("--version", action="version", version="%(prog)s 0.1.0")
